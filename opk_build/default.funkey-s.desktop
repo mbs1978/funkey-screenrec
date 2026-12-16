@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Screen Recorder
+Comment=Background framebuffer screen recorder
+Exec=screenrec.sh
+Icon=icon
+Terminal=false
+Type=Application
+Categories=applications;

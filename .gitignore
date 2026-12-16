@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Large downloaded FunKey SDK archive
+sdk/*.tar.gz
+sdk/*.tar.xz
+
+# Compiled ARM ELF binaries (rebuilt via build_opk.sh)
+src/fbrec
+src/ui_toast
+opk_build/fbrec
+opk_build/ui_toast
+
+# Captured recordings & converted videos
+output/recordings/
+*.frec
+*.mp4
+*.gif
